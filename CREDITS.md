@@ -1,0 +1,16 @@
+# Credits
+
+This project builds upon the following upstream projects:
+- [anyhow](https://crates.io/crates/anyhow) – thanks for the great crate
+- [chrono](https://crates.io/crates/chrono) – thanks for the great crate
+- [clap](https://crates.io/crates/clap) – thanks for the great crate
+- [rustls](https://crates.io/crates/rustls) – thanks for the great crate
+- [serde](https://crates.io/crates/serde) – thanks for the great crate
+- [serde_json](https://crates.io/crates/serde_json) – thanks for the great crate
+- [sha2](https://crates.io/crates/sha2) – thanks for the great crate
+- [tempfile](https://crates.io/crates/tempfile) – thanks for the great crate
+- [x509-parser](https://crates.io/crates/x509-parser) – thanks for the great crate
+
+License: MIT OR Apache-2.0
+
+Built by Lobotomy Labs
